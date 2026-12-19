@@ -39,8 +39,9 @@ Show & Tell은 물건을 가져와서 보여 주고 설명하는 발표 방식�
 
 대화가 길어지면 새 세션으로 넘어가는 습관과 다른 모델에 검토를 맡기는 방법도 소개하셨습니다. 질의응답 시간에는 직접 만들어 매일 갱신하는 'AI 공고 레이더' 대시보드를 보여 주셨습니다. 더 자세한 이야기는 발표 영상에서 확인해 보세요!
 
-- [진두찬님의 발표 영상 유튜브에서 보기][video-duchan]
-- [진두찬님이 알려주는 다양한 AI 소식 링크드인에서 받아보기][duchan-sns]
+- [진두찬님의 발표 영상 유튜브에서 보기][video-doochan]
+- [진두찬님의 발표자료 확인하기][doochan-file]
+- [진두찬님이 알려주는 다양한 AI 소식 링크드인에서 받아보기][doochan-sns]
 
 ## 발표 2. 컴퓨터공학 지식으로 만들어 가는 나만의 에이전트 구조 설계 | 이시영
 
@@ -51,6 +52,7 @@ Show & Tell은 물건을 가져와서 보여 주고 설명하는 발표 방식�
 후반부에는 AI 덕분에 결과물을 빨리 만들게 되어 남은 시간을 공부에 쓴다는 이야기를 하셨습니다. 지식을 정확히 알고 있어야 에이전트가 틀렸는지 판단할 수 있고 더 좋은 퀄리티의 결과물을 지시할 수 있다고 하셨습니다. 자세한 내용이 궁금하시면 발표 영상을 확인해 보세요!
 
 - [이시영님의 발표 영상 유튜브에서 보기][video-siyoung]
+- [이시영님의 발표자료 확인하기][siyoung-file]
 - [이시영님이 알려주는 다양한 개발 소식 링크드인에서 받아보기][siyoung-sns]
 
 ## 발표 3. AI 에이전트가 샛길로 빠진다면? | 유저스틴
@@ -62,6 +64,7 @@ Microsoft와 GitHub에서 수석 디벨로퍼 아드보캇으로 일하는 유�
 이어서 에이전트가 쓰는 글을 짧고 쉽게 다듬는 방법을 이야기하셨습니다. 영어 문서에는 ASD-STE100을 따르고, 한국어 문서에는 직접 만든 스킬과 Humanizer 한국어판을 쓰신다고 합니다. 발표에 나온 스킬은 모두 GitHub에 공개해 두셨습니다. 더 자세한 이야기는 발표 영상에서 확인해 보세요!
 
 - [유저스틴님의 발표 영상 유튜브에서 보기][video-justin]
+- [유저스틴님의 발표자료 확인하기][justin-file]
 - [유저스틴님의 에이전트 스킬 저장소 확인하기][justin-skills]
 - [유저스틴님이 알려주는 다양한 개발 소식 링크드인에서 받아보기][justin-sns]
 
@@ -80,14 +83,18 @@ Microsoft와 GitHub에서 수석 디벨로퍼 아드보캇으로 일하는 유�
 [맞다AI가 링크드인으로 행사 소식 바로 받아보기][matdaaiga-sns]
 
 [video-opening]: https://www.youtube.com/watch?v=NK-rtWeS8xg&list=PLawrkP3WwY5Y
-[video-duchan]: https://www.youtube.com/watch?v=9Cl2b5pJNfk&list=PLawrkP3WwY5Y
+[video-doochan]: https://www.youtube.com/watch?v=9Cl2b5pJNfk&list=PLawrkP3WwY5Y
 [video-siyoung]: https://www.youtube.com/watch?v=q_ZMOmkbP4c&list=PLawrkP3WwY5Y
 [video-justin]: https://www.youtube.com/watch?v=pxxnvju3_6E&list=PLawrkP3WwY5Y
+
+[doochan-file]: /archived/2026/12/doochan.pdf
+[siyoung-file]: /archived/2026/12/siyoung.pdf
+[justin-file]: /archived/2026/12/justin.pdf
 
 [justin-skills]: https://github.com/justinyoo/skills
 
 [siyoung-sns]: https://www.linkedin.com/in/krsy0411
-[duchan-sns]: https://www.linkedin.com/in/%EB%91%90%EC%B0%AC-%EC%A7%84-797b91417/
+[doochan-sns]: https://www.linkedin.com/in/%EB%91%90%EC%B0%AC-%EC%A7%84-797b91417/
 [justin-sns]: https://linkedin.com/in/justinyoo
 
 [next-event]: https://bit.ly/matdaaiga-2027-01
