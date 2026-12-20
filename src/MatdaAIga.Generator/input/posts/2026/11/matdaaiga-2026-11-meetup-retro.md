@@ -26,75 +26,70 @@ HeroImage: /images/posts/2026/11/matdaaiga-2026-11-meetup-retro-00.png
 
 ## 오프닝 | 유저스틴
 
+<iframe src="https://www.youtube.com/embed/g3CINQA_vcE" title="오프닝: AAIF와 대구 챕터 소개 | 유저스틴" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ![opening][image-06]
 
 맞다AI가 운영진 유저스틴님께서 행사의 문을 여셨습니다.
 
-유저스틴님께서는 먼저 AAIF를 소개하셨습니다. AAIF는 리눅스 재단 아래에서 2025년에 시작한 벤더 중립 재단입니다. 여러 기업이 함께 에이전틱 AI의 표준과 협력 방식을 정합니다. 에이전트를 만들 때 자주 쓰는 오픈 프로젝트도 AAIF에서 운영합니다. MCP(Model Context Protocol), goose, AGENTS.md, Agent2Agent가 모두 AAIF 프로젝트입니다. 지금은 80개 넘는 도시에서 챕터가 활동합니다.
+유저스틴님께서는 AAIF(Agentic AI Foundation)가 어떤 재단인지 소개하셨습니다. 대구가 서울에 이어 한국에서 두 번째 AAIF 챕터가 되었고, 맞다AI가가 대구 챕터를 운영한다는 소식도 전하셨습니다. 이어서 Ignite 2026에서 고른 오늘의 키워드 네 가지를 짚으며 키노트와 세 세션을 안내하셨습니다. 자세한 내용이 궁금하시면 오프닝 영상을 확인해 보세요!
 
-대구는 서울에 이어 한국에서 두 번째 AAIF 챕터가 되었고, 맞다AI가가 대구 챕터를 운영합니다. 앞으로 맞다AI가 월간 밋업 가운데 AI 에이전트를 더 깊게 다루는 주제는 AAIF 행사로 이어 갈 예정입니다.
-
-이어서 Ignite 2026에서 고른 오늘의 키워드 네 가지를 소개하셨습니다. 프런티어 생태계(Frontier Ecosystem), 업무 위임(Delegation), 비즈니스 프로세스의 에이전트화(Agentification), 에이전트 운영(Operations)입니다. 키노트와 세 세션이 이 네 키워드를 하나씩 맡아 이야기를 이어 갔습니다.
-
+- [오프닝 영상 유튜브에서 보기][video-opening]
 - [유저스틴님이 알려주는 다양한 개발 소식 링크드인에서 받아보기][justin-sns]
 
 ## 키노트. AI 에이전트가 사람과 함께 일하는 시대 | 허석
 
+<iframe src="https://www.youtube.com/embed/_pqua9yGybk" title="AI 에이전트가 사람과 함께 일하는 시대 | 허석" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ![keynote][image-04]
 
-Microsoft MVP이자 엘던솔루션 대표인 허석님께서는 Ignite 2026을 한국어로 정리해 주셨습니다. 허석님은 먼저 Build와 Ignite가 어떻게 다른지 짚으셨습니다. Build가 "무엇을 만들 수 있나요?"를 묻는 개발자 행사라면, Ignite는 "AI를 조직에 어떻게 들이고 운영하나요?"를 묻는 행사라고 설명하셨습니다.
+Microsoft MVP이자 엘던솔루션 대표인 허석님께서는 Ignite 2026을 한국어로 정리해 주셨습니다. Build가 "무엇을 만들 수 있나요?"를 묻는 개발자 행사라면, Ignite는 "AI를 조직에 어떻게 들이고 운영하나요?"를 묻는 행사라고 설명하셨습니다.
 
-이번 Ignite 키노트는 AI 생태계를 받치는 세 가지 자산을 내세웠습니다. 사람의 목적(Human Ambition), 조직의 지능(Intelligence), 신뢰(Trust)입니다. 사람이 목적을 정하고, 조직이 지식을 쌓고, 신뢰가 있어야 규모를 키울 수 있다는 이야기입니다. 허석님은 각 부분마다 Copilot과 Autopilot, Work IQ와 플러그인, Agent 365 같은 관련 제품과 데모를 함께 보여 주셨습니다.
+이번 Ignite 키노트가 내세운 세 가지 자산인 사람의 목적, 조직의 지능, 신뢰를 관련 제품 데모와 함께 보여 주셨습니다. 앞으로는 조직도(org chart)보다 일이 흐르는 경로를 그린 업무도(work chart)가 더 중요해진다는 이야기도 하셨습니다. 더 자세한 이야기는 발표 영상에서 확인해 보세요!
 
-허석님은 마지막으로 일하는 방식이 어떻게 바뀌는지 이야기하셨습니다. 앞으로는 부서와 직급으로 그린 조직도(org chart)보다 일이 흐르는 경로를 따라 그린 업무도(work chart)가 더 중요해질 것이라고 하셨습니다. 에이전트는 실행을 맡고, 사람은 방향을 잡고 판단하게 된다는 설명입니다. 허석님은 내일부터 해 볼 일로 업무 하나를 골라 흐름을 그리고, 맡길 일과 판단할 일을 나눠 작게 시작해 보라고 권하셨습니다.
-
-"기술에는 포부가 없지만, 사람에게는 포부가 있습니다."라는 사티아 나델라의 말로 키노트를 마무리하셨습니다. 이어지는 세션을 듣기 전에 큰 그림을 잡을 수 있는 시간이었습니다.
-
+- [허석님의 발표 영상 유튜브에서 보기][video-seok]
 - [허석님의 발표자료 확인하기][seok-file]
 - [허석님이 알려주는 다양한 개발 소식 링크드인에서 받아보기][seok-sns]
 
 ## Session1. AI 사원, 이번 일은 자네에게 맡기겠네! | 이동수
 
+<iframe src="https://www.youtube.com/embed/mVcS1cIo3jk" title="AI 사원, 이번 일은 자네에게 맡기겠네! | 이동수" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ![session1][image-02]
 
-[Microsoft 학생 홍보대사][msa]로 활동 중인 이동수님께서는 "시켜야만 일을 하던 AI가 먼저 챙겨 주는 미래"를 이야기하셨습니다. 이동수님은 우리가 보통 AI에게 요약이나 자료 찾기, 초안 쓰기 같은 일을 시킨다고 짚으셨습니다. 그러다 보면 요청하고 답을 받고 다시 요청하는 일이 끝없이 이어진다고 하셨습니다. 그리고 이 고리를 끊으려면 AI에게 일을 어떻게 맡겨야 하는지 물으셨습니다.
+[Microsoft 학생 홍보대사][msa]로 활동 중인 이동수님께서는 "시켜야만 일을 하던 AI가 먼저 챙겨 주는 미래"를 이야기하셨습니다. AI에게 요청하고, 답을 받고, 다시 요청하는 일을 끝없이 되풀이하지 않으려면 일을 어떻게 맡겨야 하는지 물으셨습니다.
 
-이동수님은 Microsoft 365 Copilot으로 일하는 방식을 네 가지로 나누셨습니다. Chat으로는 묻고 답을 받고, Cowork에는 업무 한 건을 맡긴다고 설명하셨습니다. Code로는 필요한 업무 도구를 만들고, Autopilot에는 계속 챙길 목표를 맡긴다고 합니다. Autopilot은 아직 출시를 준비하는 단계라서, 데모는 지금 쓸 수 있는 Cowork에 집중하셨습니다.
+데모에서는 가상의 온라인 의류 쇼핑몰에서 생긴 배송 지연 처리를 Microsoft 365 Copilot의 Cowork에 맡기셨습니다. 일을 맡길 때 정할 세 가지와 바로 맡겨 볼 만한 업무 예시도 함께 정리해 주셨습니다. 자세한 내용이 궁금하시면 발표 영상을 확인해 보세요!
 
-데모에서는 가상의 온라인 의류 쇼핑몰 "칼도바"의 배송 지연 처리를 Cowork에 맡기셨습니다. Cowork는 배송사 메일에서 운송장 번호를 찾고, 주문표에서 그 주문 두 건의 배송 예정일만 고칩니다. 공지에 없는 주문은 그대로 둡니다. 고객 안내 메일은 담당자가 받는 사람과 내용을 확인하고 승인한 뒤에 보냅니다. 이렇게 한 번 처리한 과정은 스킬로 저장해 다음에도 그대로 쓸 수 있다고 합니다. 일을 미리 걸어 두는 방법도 보여 주셨습니다. 고객센터가 문을 열기 30분 전인 오전 8시 30분에 밤사이 들어온 문의를 요약하도록 예약합니다. 배송사에서 지연 메일이 오면 같은 처리를 시작하도록 조건도 정해 둡니다.
-
-이동수님은 일을 맡길 때 세 가지만 정하면 된다고 정리하셨습니다. 어떤 자료와 기준을 줄지, 어디까지 맡길지, 어떤 결과물을 받을지입니다. 회의 후속 문서 정리, 지출 증빙 대조, 주간 일정 정리처럼 바로 맡겨 볼 만한 예시도 함께 보여 주셨습니다. 내일 처음 맡길 일 하나를 골라 보라는 마무리가 기억에 남았습니다.
-
+- [이동수님의 발표 영상 유튜브에서 보기][video-dongsu]
 - [이동수님의 발표자료 확인하기][dongsu-file]
 - [이동수님이 알려주는 다양한 개발 소식 링크드인에서 받아보기][dongsu-sns]
 
 ## Session2. Agentify: 반복을 맡기고, 중요한 일에 집중하세요 | 탁유진
 
+<iframe src="https://www.youtube.com/embed/2anhMdFuPpA" title="Agentify: 반복을 맡기고, 중요한 일에 집중하세요 | 탁유진" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ![session2][image-03]
 
-[Microsoft 학생 홍보대사][msa]로 활동 중인 탁유진님께서는 학원에서 학부모 상담을 준비하는 상담 담당자의 하루를 예로 드셨습니다. 수강료를 내지 않은 학생의 학부모에게 전화하려면 결제 플랫폼, 종이 상담지, 엑셀 수업일지, 회사 메신저를 하나씩 열어 봐야 한다고 하셨습니다. 고객을 이해하는 데 써야 할 시간을 정보를 모으는 데 쓰고 있다는 지적입니다. 탁유진님은 이런 "일을 위한 일"을 에이전트가 맡으면 하루가 어떻게 바뀌는지 보여 주셨습니다.
+[Microsoft 학생 홍보대사][msa]로 활동 중인 탁유진님께서는 학원에서 학부모 상담을 준비하는 담당자의 하루를 예로 드셨습니다. 담당자는 전화 한 통을 하려고 결제 플랫폼, 종이 상담지, 엑셀 수업일지, 회사 메신저를 하나씩 열어 봅니다. 탁유진님은 이런 "일을 위한 일"을 에이전트가 맡으면 하루가 어떻게 바뀌는지 보여 주셨습니다.
 
-탁유진님은 에이전트가 코딩 에이전트만 뜻하지 않는다고 짚으셨습니다. 상담 준비 에이전트, 고객 분석 에이전트처럼 업무의 맥락을 이해하고 허용된 도구로 일하는 AI는 모두 에이전트라고 설명하셨습니다. 그리고 에이전트를 잘 쓰려면 답변을 잘 받는 것보다 에이전트를 업무 흐름 안 알맞은 자리에 두는 것이 중요하다고 강조하셨습니다. Ignite에서 말한 "Agentify"도 같은 뜻이라고 덧붙이셨습니다.
+에이전트를 잘 쓰려면 답변을 잘 받는 것보다 에이전트를 업무 흐름 안 알맞은 자리에 두는 것이 중요하다고 강조하셨습니다. 내 업무에 Agentify를 적용하는 다섯 단계도 정리해 주셨습니다. 더 자세한 이야기는 발표 영상에서 확인해 보세요!
 
-발표에서는 일을 에이전트(Agent), 정해진 규칙대로 도는 워크플로(Workflow), 사람이 쓰는 앱(App) 세 가지로 나눠 보셨습니다. 이를 받쳐 주는 Microsoft의 플랫폼으로는 Copilot, IQ, Agent 365를 소개하셨습니다. 그리고 Ignite에서 공개한 Copilot 데모로 계약 갱신을 앞둔 영업 담당자의 하루를 살펴보았습니다.
-
-마지막으로 내 업무에 Agentify를 적용하는 다섯 단계를 정리하셨습니다. 먼저 개선할 업무 결과를 정하고, Copilot이 판단할 수 있게 필요한 정보를 연결하라고 하셨습니다. 그다음에는 에이전트와 워크플로와 사람의 역할을 나누고, 사람들이 자연스럽게 쓸 수 있게 만들라고 권하셨습니다. 운영하면서는 성과와 통제를 함께 확인해야 한다고 하셨습니다. 바로 따라 해 볼 만한 내용이었습니다.
-
+- [탁유진님의 발표 영상 유튜브에서 보기][video-yujin]
 - [탁유진님의 발표자료 확인하기][yujin-file]
 - [탁유진님이 알려주는 다양한 개발 소식 링크드인에서 받아보기][yujin-sns]
 
 ## Session3. AI야, 잘했는지는 내가 정할게. | 이종화
 
+<iframe src="https://www.youtube.com/embed/13aDp_jThsE" title="AI야, 잘했는지는 내가 정할게. | 이종화" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ![session3][image-05]
 
-AAIF 대구 챕터 운영진인 이종화님께서는 AI 에이전트를 조직의 일원으로 만드는 운영 전략을 다루셨습니다. 발표는 마법 빗자루에게 명령을 잘못 내려 집이 물바다가 된 미키마우스 애니메이션으로 시작했습니다. AI 에이전트도 일을 시킨 뒤에 관리하지 못하면 똑같이 일을 엉망으로 만든다는 이야기입니다. 그러면 에이전트를 만든 다음에는 무엇을 해야 할까요? 이종화님은 Microsoft Foundry에서 에이전트를 만들고, 배포하고, 운영하고, 개선하는 흐름을 소개하셨습니다.
+[AAIF 대구 챕터][aaif-daegu] 운영진인 이종화님께서는 AI 에이전트를 조직의 일원으로 만드는 운영 전략을 다루셨습니다. 발표는 마법 빗자루에게 명령을 잘못 내려 집이 물바다가 된 미키마우스 애니메이션으로 시작했습니다. 에이전트도 일을 시킨 뒤에 관리하지 못하면 똑같이 일을 엉망으로 만든다는 이야기입니다.
 
-예시로는 Ignite 세션에 나온 가상 기업 칼도바(Caldova)의 거래 협상을 드셨습니다. 고객사가 계약 조건을 바꿔 달라고 요청한 상황입니다. 고객 요청을 받아 협상을 조율하는 거래 협상 에이전트와, 수익성을 계산하고 내부 정책을 검토하는 거래 분석 에이전트가 함께 일합니다. 이종화님은 에이전트에게 일을 맡기려면 네 가지 질문에 답해야 한다고 하셨습니다. 업무를 맡길 준비가 되었는지, 어디서 맡길지, 제대로 일하고 있는지, 시키지 않아도 일할 수 있는지입니다.
+이어서 Microsoft Foundry에서 에이전트를 만들고, 배포하고, 운영하고, 개선하는 흐름을 가상 기업의 거래 협상 사례로 보여 주셨습니다. 업무는 에이전트에게 맡겨도 책임은 사람에게 남는다는 메시지가 오래 남았습니다. 자세한 내용이 궁금하시면 발표 영상을 확인해 보세요!
 
-이종화님은 Foundry에서 에이전트에게 권한을 어디까지 줄지 정하고 실행 과정을 추적하는 화면을 보여 주셨습니다. Foundry는 평가 결과를 바탕으로 개선안을 만들고 점수도 매긴다고 합니다. 다만 이종화님은 점수가 높다고 꼭 좋은 개선안은 아니라고 짚으셨습니다. 테스트에서 만점을 받은 개선안이 알고 보니 평가 기준에만 맞춘 답이었던 도요타 사례도 소개하셨습니다. 개선이 옳은 방향인지는 사람이 직접 판단해야 한다는 뜻입니다. 에이전트가 스스로 일하는 방식도 소개하셨습니다. 고객이 거래 제안 메일을 보내면 에이전트가 일을 시작하고, 자동 승인 조건에 맞지 않으면 사람에게 승인을 요청하는 방식입니다. 회사 곳곳에 에이전트가 늘어날 때 Agent 365로 한곳에서 관리하는 방법도 함께 다루셨습니다. 에이전트가 처리한 건수보다 실제 성과를 봐야 한다는 말도 덧붙이셨습니다.
-
-업무는 에이전트에게 맡겨도 책임은 사람에게 남는다는 메시지가 오래 남았습니다. 에이전트는 만드는 것보다 만든 뒤에 확인하고 다듬는 일이 더 중요하다는 점을 다시 생각해 볼 수 있었습니다.
-
+- [이종화님의 발표 영상 유튜브에서 보기][video-jonghwa]
 - [이종화님의 발표자료 확인하기][jonghwa-file]
 - [이종화님이 알려주는 다양한 개발 소식 링크드인에서 받아보기][jonghwa-sns]
 
@@ -110,8 +105,6 @@ AAIF 대구 챕터 운영진인 이종화님께서는 AI 에이전트를 조직�
 
 [맞다AI가 링크드인으로 행사 소식 바로 받아보기][matdaaiga-sns]
 
-행사에 참석하면 [LF 행사 행동 강령][coc]과 [개인정보 정책][privacy]에 동의한 것으로 봅니다.
-
 [image-00]: /images/posts/2026/11/matdaaiga-2026-11-meetup-retro-00.png
 [image-01]: /images/posts/2026/11/matdaaiga-2026-11-meetup-retro-01.jpg
 [image-02]: /images/posts/2026/11/matdaaiga-2026-11-meetup-retro-02.jpg
@@ -120,6 +113,11 @@ AAIF 대구 챕터 운영진인 이종화님께서는 AI 에이전트를 조직�
 [image-05]: /images/posts/2026/11/matdaaiga-2026-11-meetup-retro-05.jpg
 [image-06]: /images/posts/2026/11/matdaaiga-2026-11-meetup-retro-06.jpg
 
+[video-opening]: https://www.youtube.com/watch?v=g3CINQA_vcE&list=PLJXv006U01g0
+[video-seok]: https://www.youtube.com/watch?v=_pqua9yGybk&list=PLJXv006U01g0
+[video-dongsu]: https://www.youtube.com/watch?v=mVcS1cIo3jk&list=PLJXv006U01g0
+[video-yujin]: https://www.youtube.com/watch?v=2anhMdFuPpA&list=PLJXv006U01g0
+[video-jonghwa]: https://www.youtube.com/watch?v=13aDp_jThsE&list=PLJXv006U01g0
 
 [seok-file]: /archived/2026/11/seok.pdf
 [dongsu-file]: /archived/2026/11/dongsu.pdf
@@ -132,7 +130,6 @@ AAIF 대구 챕터 운영진인 이종화님께서는 AI 에이전트를 조직�
 [jonghwa-sns]: https://www.linkedin.com/in/jonghwa-lee-527297397/
 
 [msa]: https://mvp.microsoft.com/studentambassadors
+[aaif-daegu]: https://luma.com/aaif-daegu
 [next-event]: https://bit.ly/matdaaiga-2026-12
 [matdaaiga-sns]: https://www.linkedin.com/company/matdaaiga
-[coc]: https://events.linuxfoundation.org/about/code-of-conduct
-[privacy]: https://www.linuxfoundation.org/legal/privacy-policy
