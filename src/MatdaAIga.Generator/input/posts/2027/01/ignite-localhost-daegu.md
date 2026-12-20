@@ -1,6 +1,6 @@
 Title: 2027년 1월 워크숍 - Ignite //localhost Daegu
 Lead: AI 지식을 듣기만 하는 건 이제 멈추고, 직접 실습해 보는 건 어떨까요?
-Published: 2026-12-19T12:00:00
+Published: 2026-12-20
 Tags:
   - Microsoft
   - Microsoft Ignite
