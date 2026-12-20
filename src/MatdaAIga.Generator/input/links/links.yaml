@@ -3,6 +3,15 @@
 name: 맞다AI가 인스타그램 프로필 링크
 
 links:
+- title: Ignite //localhost Daegu
+  url: https://bit.ly/matdaaiga-2027-01-global
+  image_url: /images/posts/2027/01/ignite-localhost-daegu-00.jpg
+- title: AAIF Daegu| AI Agent Show & Tell 후기
+  url: https://matdaaiga.kr/2026/12/19/aaif-daegu-ai-agent-show-and-tell-retro
+  image_url: /images/posts/2026/12/aaif-daegu-ai-agent-show-and-tell-retro-00.png
+- title: AAIF Daegu| AI Agent Show & Tell
+  url: https://bit.ly/matdaaiga-2026-12
+  image_url: /images/posts/2026/12/aaif-daegu-ai-agent-show-and-tell-00.jpg
 - title: AAIF Daegu| Agentic AI Night 후기
   url: https://matdaaiga.kr/2026/11/28/matdaaiga-2026-11-meetup-retro
   image_url: /images/posts/2026/11/matdaaiga-2026-11-meetup-retro-00.png
