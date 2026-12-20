@@ -3,6 +3,11 @@
 name: 맞다AI가 행사 목록
 
 links:
+- title: "2027년 01월 Ignite //localhost Daegu"
+  event_url: https://bit.ly/matdaaiga-2027-01-global
+- title: "2026년 12월 AAIF Daegu: AI Agent Show & Tell"
+  retro_url: https://matdaaiga.kr/2026/12/19/aaif-daegu-ai-agent-show-and-tell-retro
+  event_url: https://bit.ly/matdaaiga-2026-12
 - title: "2026년 11월 AAIF Daegu: Agentic AI Night"
   retro_url: https://matdaaiga.kr/2026/11/28/matdaaiga-2026-11-meetup-retro
   event_url: https://bit.ly/matdaaiga-2026-11
