@@ -39,9 +39,9 @@ Show & Tell은 물건을 가져와서 보여 주고 설명하는 발표 방식�
 
 대화가 길어지면 새 세션으로 넘어가는 습관과 다른 모델에 검토를 맡기는 방법도 소개하셨습니다. 질의응답 시간에는 직접 만들어 매일 갱신하는 'AI 공고 레이더' 대시보드를 보여 주셨습니다. 더 자세한 이야기는 발표 영상에서 확인해 보세요!
 
-- [진두찬님의 발표 영상 유튜브에서 보기][video-doochan]
-- [진두찬님의 발표자료 확인하기][doochan-file]
-- [진두찬님이 알려주는 다양한 AI 소식 링크드인에서 받아보기][doochan-sns]
+- [진두찬님의 발표 영상 유튜브에서 보기][video-duchan]
+- [진두찬님의 발표자료 확인하기][duchan-file]
+- [진두찬님이 알려주는 다양한 AI 소식 링크드인에서 받아보기][duchan-sns]
 
 ## 발표 2. 컴퓨터공학 지식으로 만들어 가는 나만의 에이전트 구조 설계 | 이시영
 
@@ -83,18 +83,18 @@ Microsoft와 GitHub에서 수석 디벨로퍼 아드보캇으로 일하는 유�
 [맞다AI가 링크드인으로 행사 소식 바로 받아보기][matdaaiga-sns]
 
 [video-opening]: https://www.youtube.com/watch?v=NK-rtWeS8xg&list=PLawrkP3WwY5Y
-[video-doochan]: https://www.youtube.com/watch?v=9Cl2b5pJNfk&list=PLawrkP3WwY5Y
+[video-duchan]: https://www.youtube.com/watch?v=9Cl2b5pJNfk&list=PLawrkP3WwY5Y
 [video-siyoung]: https://www.youtube.com/watch?v=q_ZMOmkbP4c&list=PLawrkP3WwY5Y
 [video-justin]: https://www.youtube.com/watch?v=pxxnvju3_6E&list=PLawrkP3WwY5Y
 
-[doochan-file]: /archived/2026/12/doochan.pdf
+[duchan-file]: /archived/2026/12/duchan.pdf
 [siyoung-file]: /archived/2026/12/siyoung.pdf
 [justin-file]: /archived/2026/12/justin.pdf
 
 [justin-skills]: https://github.com/justinyoo/skills
 
 [siyoung-sns]: https://www.linkedin.com/in/krsy0411
-[doochan-sns]: https://www.linkedin.com/in/%EB%91%90%EC%B0%AC-%EC%A7%84-797b91417/
+[duchan-sns]: https://www.linkedin.com/in/%EB%91%90%EC%B0%AC-%EC%A7%84-797b91417/
 [justin-sns]: https://linkedin.com/in/justinyoo
 
 [next-event]: https://bit.ly/matdaaiga-2027-01
